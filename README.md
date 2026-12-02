@@ -1,5 +1,15 @@
 # Dev Day E-Ink Terminal — Factory Firmware
 
+## About the project
+
+OpenAI commissioned this 7.5-inch e-paper desk terminal for DevDay 2026. What started as a brief for conference merch became a DIY hardware kit: something developers could assemble in minutes, plug into a laptop, and keep using after the event. We produced 300 units for internal and developer gifting.
+
+I wrote the custom firmware from scratch in C++ for the ESP32-S3. It draws the 800×480 interface in 1-bit monochrome and gives you three views: Codex usage (with your pet and token history), weather, and your calendar. I also built the local USB sync tools and a browser emulator that runs the same drawing and button code as the device.
+
+See the [OpenAI DevDay Terminals case study](https://jeremycai.com/openai-devday-terminals) for the design and production story, photos, and an interactive 3D model.
+
+## The DIY kit
+
 Mass-production firmware RC for the 7.5" (OG) DIY Kit: XIAO ESP32-S3
 Plus driving an 800×480 UC8179 e-paper, Arduino framework.
 
